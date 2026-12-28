@@ -6,6 +6,7 @@ import Home from "./pages/Home";
 import Contact from "./pages/Contact";
 import CaseStudyDetail from "./pages/CaseStudyDetail";
 import SpectrumASelfReflectionToolPrivacyPolicy from "./pages/SpectrumASelfReflectionToolPrivacyPolicy";
+import AiFactory from "./pages/AiFactory";
 
 export default function App() {
   return (
@@ -17,6 +18,7 @@ export default function App() {
           <Route path="/contact" element={<Contact />} />
           <Route path="/case-studies/:slug" element={<CaseStudyDetail />} />
           <Route path="/spectrum-a-self-reflection-tool-privacy-policy" element={<SpectrumASelfReflectionToolPrivacyPolicy />} />
+          <Route path="/ai-factory" element={<AiFactory />} />
         </Routes>
       </main>
       <Footer />
